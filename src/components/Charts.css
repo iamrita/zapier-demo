@@ -1,0 +1,160 @@
+.chart-card {
+  min-height: 300px;
+}
+
+.chart-container {
+  width: 100%;
+}
+
+.chart-tooltip {
+  background: var(--card-03);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.tooltip-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.tooltip-value {
+  font-size: 12px;
+  color: var(--fg-secondary);
+}
+
+.tooltip-list {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.tooltip-item {
+  font-size: 11px;
+  color: var(--fg-secondary);
+  padding-left: 8px;
+  border-left: 2px solid var(--accent);
+}
+
+.pie-layout {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pie-container {
+  flex: 1;
+  min-width: 180px;
+}
+
+.pie-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 140px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-label {
+  flex: 1;
+  color: var(--fg-secondary);
+}
+
+.legend-value {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.company-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.company-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-name {
+  font-size: 13px;
+  width: 140px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--fg-secondary);
+}
+
+.company-bar-track {
+  flex: 1;
+  height: 28px;
+  background: var(--card-02);
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.company-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+}
+
+.company-bar-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+}
+
+.topic-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.topic-tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  background: var(--card-02);
+  color: var(--fg-secondary);
+  cursor: default;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.topic-tag:hover {
+  border-color: var(--accent);
+  color: var(--fg);
+  background: var(--card-03);
+}
+
+.topic-count {
+  font-weight: 700;
+  color: var(--accent);
+  margin-left: 4px;
+}
